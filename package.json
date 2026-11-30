@@ -1,0 +1,14 @@
+{
+    "name": "study-me-backend",
+    "version": "1.0.0",
+    "description": "Backend for CST3144 lesson booking system",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "license": "UNLICENSED",
+    "dependencies": {
+        "dotenv": "^18.0.10",
+        "mongodb": "^7.9.1"
+    }
+}
